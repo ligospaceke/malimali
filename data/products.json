@@ -1,0 +1,1237 @@
+[
+ {
+  "id": "sufuria-24cm",
+  "name": "Aluminium sufuria 24cm / 8L",
+  "category": "cookware",
+  "size": "24cm, 8 litres",
+  "description": "Durable aluminium sufuria with a snug lid, a good size for a small family or bedsitter.",
+  "in_stock": true,
+  "tiers": [
+   {
+    "tier": "piece",
+    "label": "Piece",
+    "short": "piece",
+    "unit_qty": 1,
+    "price_kes": null
+   },
+   {
+    "tier": "half_dozen",
+    "label": "Half-dozen (6)",
+    "short": "half-dozen",
+    "unit_qty": 6,
+    "price_kes": null
+   },
+   {
+    "tier": "dozen",
+    "label": "Dozen (12)",
+    "short": "dozen",
+    "unit_qty": 12,
+    "price_kes": null
+   },
+   {
+    "tier": "carton",
+    "label": "Carton",
+    "short": "carton",
+    "unit_qty": 6,
+    "price_kes": null
+   }
+  ]
+ },
+ {
+  "id": "sufuria-28cm",
+  "name": "Aluminium sufuria 28cm / 12L",
+  "category": "cookware",
+  "size": "28cm, 12 litres",
+  "description": "Durable aluminium sufuria with a snug lid, a good size for a family of five to eight.",
+  "in_stock": true,
+  "tiers": [
+   {
+    "tier": "piece",
+    "label": "Piece",
+    "short": "piece",
+    "unit_qty": 1,
+    "price_kes": null
+   },
+   {
+    "tier": "half_dozen",
+    "label": "Half-dozen (6)",
+    "short": "half-dozen",
+    "unit_qty": 6,
+    "price_kes": null
+   },
+   {
+    "tier": "dozen",
+    "label": "Dozen (12)",
+    "short": "dozen",
+    "unit_qty": 12,
+    "price_kes": null
+   },
+   {
+    "tier": "carton",
+    "label": "Carton",
+    "short": "carton",
+    "unit_qty": 6,
+    "price_kes": null
+   }
+  ]
+ },
+ {
+  "id": "sufuria-32cm",
+  "name": "Aluminium sufuria 32cm / 18L",
+  "category": "cookware",
+  "size": "32cm, 18 litres",
+  "description": "Durable aluminium sufuria with a snug lid, a good size for Sunday lunch and visitors.",
+  "in_stock": true,
+  "tiers": [
+   {
+    "tier": "piece",
+    "label": "Piece",
+    "short": "piece",
+    "unit_qty": 1,
+    "price_kes": null
+   },
+   {
+    "tier": "half_dozen",
+    "label": "Half-dozen (6)",
+    "short": "half-dozen",
+    "unit_qty": 6,
+    "price_kes": null
+   },
+   {
+    "tier": "dozen",
+    "label": "Dozen (12)",
+    "short": "dozen",
+    "unit_qty": 12,
+    "price_kes": null
+   },
+   {
+    "tier": "carton",
+    "label": "Carton",
+    "short": "carton",
+    "unit_qty": 6,
+    "price_kes": null
+   }
+  ]
+ },
+ {
+  "id": "sufuria-36cm",
+  "name": "Aluminium sufuria 36cm / 28L",
+  "category": "cookware",
+  "size": "36cm, 28 litres",
+  "description": "Durable aluminium sufuria with a snug lid, a good size for bigger gatherings and visitors.",
+  "in_stock": true,
+  "tiers": [
+   {
+    "tier": "piece",
+    "label": "Piece",
+    "short": "piece",
+    "unit_qty": 1,
+    "price_kes": null
+   },
+   {
+    "tier": "half_dozen",
+    "label": "Half-dozen (6)",
+    "short": "half-dozen",
+    "unit_qty": 6,
+    "price_kes": null
+   },
+   {
+    "tier": "dozen",
+    "label": "Dozen (12)",
+    "short": "dozen",
+    "unit_qty": 12,
+    "price_kes": null
+   },
+   {
+    "tier": "carton",
+    "label": "Carton",
+    "short": "carton",
+    "unit_qty": 6,
+    "price_kes": null
+   }
+  ]
+ },
+ {
+  "id": "sufuria-40cm",
+  "name": "Aluminium sufuria 40cm / 40L",
+  "category": "cookware",
+  "size": "40cm, 40 litres",
+  "description": "Durable aluminium sufuria with a snug lid, a good size for caterers and canteens.",
+  "in_stock": true,
+  "tiers": [
+   {
+    "tier": "piece",
+    "label": "Piece",
+    "short": "piece",
+    "unit_qty": 1,
+    "price_kes": null
+   },
+   {
+    "tier": "half_dozen",
+    "label": "Half-dozen (6)",
+    "short": "half-dozen",
+    "unit_qty": 6,
+    "price_kes": null
+   },
+   {
+    "tier": "dozen",
+    "label": "Dozen (12)",
+    "short": "dozen",
+    "unit_qty": 12,
+    "price_kes": null
+   },
+   {
+    "tier": "carton",
+    "label": "Carton",
+    "short": "carton",
+    "unit_qty": 6,
+    "price_kes": null
+   }
+  ]
+ },
+ {
+  "id": "sufuria-50cm",
+  "name": "Aluminium sufuria 50cm / 70L",
+  "category": "cookware",
+  "size": "50cm, 70 litres",
+  "description": "Durable aluminium sufuria with a snug lid, a good size for caterers, canteens and events.",
+  "in_stock": true,
+  "tiers": [
+   {
+    "tier": "piece",
+    "label": "Piece",
+    "short": "piece",
+    "unit_qty": 1,
+    "price_kes": null
+   },
+   {
+    "tier": "half_dozen",
+    "label": "Half-dozen (6)",
+    "short": "half-dozen",
+    "unit_qty": 6,
+    "price_kes": null
+   },
+   {
+    "tier": "dozen",
+    "label": "Dozen (12)",
+    "short": "dozen",
+    "unit_qty": 12,
+    "price_kes": null
+   },
+   {
+    "tier": "carton",
+    "label": "Carton",
+    "short": "carton",
+    "unit_qty": 6,
+    "price_kes": null
+   }
+  ]
+ },
+ {
+  "id": "degchi-60cm",
+  "name": "Commercial degchi 60cm / 90L",
+  "category": "cookware",
+  "size": "60cm, 90 litres",
+  "description": "Extra-large degchi for schools, institutions and big events. Ordered to source.",
+  "in_stock": true,
+  "tiers": [
+   {
+    "tier": "piece",
+    "label": "Piece",
+    "short": "piece",
+    "unit_qty": 1,
+    "price_kes": null
+   }
+  ]
+ },
+ {
+  "id": "sufuria-set-4pc",
+  "name": "Sufuria set, 4-piece assorted",
+  "category": "cookware",
+  "size": "4L to 8L",
+  "description": "A starter set of four nesting sufurias with lids, popular with newlyweds and first-time households.",
+  "in_stock": true,
+  "tiers": [
+   {
+    "tier": "piece",
+    "label": "Piece",
+    "short": "piece",
+    "unit_qty": 1,
+    "price_kes": null
+   },
+   {
+    "tier": "half_dozen",
+    "label": "Half-dozen (6)",
+    "short": "half-dozen",
+    "unit_qty": 6,
+    "price_kes": null
+   },
+   {
+    "tier": "dozen",
+    "label": "Dozen (12)",
+    "short": "dozen",
+    "unit_qty": 12,
+    "price_kes": null
+   },
+   {
+    "tier": "carton",
+    "label": "Carton",
+    "short": "carton",
+    "unit_qty": 6,
+    "price_kes": null
+   }
+  ]
+ },
+ {
+  "id": "frying-pan",
+  "name": "Non-stick frying pan",
+  "category": "cookware",
+  "size": "Assorted sizes",
+  "description": "Non-stick frying pan for everyday cooking.",
+  "in_stock": true,
+  "tiers": [
+   {
+    "tier": "piece",
+    "label": "Piece",
+    "short": "piece",
+    "unit_qty": 1,
+    "price_kes": null
+   },
+   {
+    "tier": "half_dozen",
+    "label": "Half-dozen (6)",
+    "short": "half-dozen",
+    "unit_qty": 6,
+    "price_kes": null
+   },
+   {
+    "tier": "dozen",
+    "label": "Dozen (12)",
+    "short": "dozen",
+    "unit_qty": 12,
+    "price_kes": null
+   },
+   {
+    "tier": "carton",
+    "label": "Carton",
+    "short": "carton",
+    "unit_qty": 12,
+    "price_kes": null
+   }
+  ]
+ },
+ {
+  "id": "chapati-pan",
+  "name": "Non-stick chapati pan",
+  "category": "cookware",
+  "size": "Flat pan",
+  "description": "Flat non-stick pan sized for chapati and pancakes.",
+  "in_stock": true,
+  "tiers": [
+   {
+    "tier": "piece",
+    "label": "Piece",
+    "short": "piece",
+    "unit_qty": 1,
+    "price_kes": null
+   },
+   {
+    "tier": "half_dozen",
+    "label": "Half-dozen (6)",
+    "short": "half-dozen",
+    "unit_qty": 6,
+    "price_kes": null
+   },
+   {
+    "tier": "dozen",
+    "label": "Dozen (12)",
+    "short": "dozen",
+    "unit_qty": 12,
+    "price_kes": null
+   },
+   {
+    "tier": "carton",
+    "label": "Carton",
+    "short": "carton",
+    "unit_qty": 12,
+    "price_kes": null
+   }
+  ]
+ },
+ {
+  "id": "whistling-kettle",
+  "name": "Whistling tea kettle",
+  "category": "cookware",
+  "size": "Non-electric",
+  "description": "Stovetop kettle that whistles when the water boils.",
+  "in_stock": true,
+  "tiers": [
+   {
+    "tier": "piece",
+    "label": "Piece",
+    "short": "piece",
+    "unit_qty": 1,
+    "price_kes": null
+   },
+   {
+    "tier": "half_dozen",
+    "label": "Half-dozen (6)",
+    "short": "half-dozen",
+    "unit_qty": 6,
+    "price_kes": null
+   },
+   {
+    "tier": "dozen",
+    "label": "Dozen (12)",
+    "short": "dozen",
+    "unit_qty": 12,
+    "price_kes": null
+   },
+   {
+    "tier": "carton",
+    "label": "Carton",
+    "short": "carton",
+    "unit_qty": 12,
+    "price_kes": null
+   }
+  ]
+ },
+ {
+  "id": "pressure-cooker",
+  "name": "Pressure cooker",
+  "category": "cookware",
+  "size": "Non-electric",
+  "description": "Cook beans, ndengu and meat faster and with less fuel.",
+  "in_stock": true,
+  "tiers": [
+   {
+    "tier": "piece",
+    "label": "Piece",
+    "short": "piece",
+    "unit_qty": 1,
+    "price_kes": null
+   },
+   {
+    "tier": "half_dozen",
+    "label": "Half-dozen (6)",
+    "short": "half-dozen",
+    "unit_qty": 6,
+    "price_kes": null
+   },
+   {
+    "tier": "dozen",
+    "label": "Dozen (12)",
+    "short": "dozen",
+    "unit_qty": 12,
+    "price_kes": null
+   },
+   {
+    "tier": "carton",
+    "label": "Carton",
+    "short": "carton",
+    "unit_qty": 4,
+    "price_kes": null
+   }
+  ]
+ },
+ {
+  "id": "dinner-set-12pc",
+  "name": "Dinner set, 12-piece",
+  "category": "tableware",
+  "size": "Porcelain or melamine",
+  "description": "A 12-piece set for a small family, packed to reduce breakage.",
+  "in_stock": true,
+  "tiers": [
+   {
+    "tier": "piece",
+    "label": "Piece",
+    "short": "piece",
+    "unit_qty": 1,
+    "price_kes": null
+   },
+   {
+    "tier": "half_dozen",
+    "label": "Half-dozen (6)",
+    "short": "half-dozen",
+    "unit_qty": 6,
+    "price_kes": null
+   },
+   {
+    "tier": "dozen",
+    "label": "Dozen (12)",
+    "short": "dozen",
+    "unit_qty": 12,
+    "price_kes": null
+   },
+   {
+    "tier": "carton",
+    "label": "Carton",
+    "short": "carton",
+    "unit_qty": 4,
+    "price_kes": null
+   }
+  ]
+ },
+ {
+  "id": "dinner-set-24pc",
+  "name": "Dinner set, 24-piece",
+  "category": "tableware",
+  "size": "Porcelain or melamine",
+  "description": "A 24-piece set for families who host often.",
+  "in_stock": true,
+  "tiers": [
+   {
+    "tier": "piece",
+    "label": "Piece",
+    "short": "piece",
+    "unit_qty": 1,
+    "price_kes": null
+   },
+   {
+    "tier": "half_dozen",
+    "label": "Half-dozen (6)",
+    "short": "half-dozen",
+    "unit_qty": 6,
+    "price_kes": null
+   },
+   {
+    "tier": "dozen",
+    "label": "Dozen (12)",
+    "short": "dozen",
+    "unit_qty": 12,
+    "price_kes": null
+   },
+   {
+    "tier": "carton",
+    "label": "Carton",
+    "short": "carton",
+    "unit_qty": 2,
+    "price_kes": null
+   }
+  ]
+ },
+ {
+  "id": "dinner-set-72pc",
+  "name": "Dinner set, 72-piece",
+  "category": "tableware",
+  "size": "Porcelain",
+  "description": "Large set for weddings and big households. Ordered to source.",
+  "in_stock": true,
+  "tiers": [
+   {
+    "tier": "piece",
+    "label": "Piece",
+    "short": "piece",
+    "unit_qty": 1,
+    "price_kes": null
+   }
+  ]
+ },
+ {
+  "id": "flask-1l",
+  "name": "Thermos vacuum flask 1L",
+  "category": "tableware",
+  "size": "1 litre",
+  "description": "Keeps tea hot for hours. We check the insulation seal before sale.",
+  "in_stock": true,
+  "tiers": [
+   {
+    "tier": "piece",
+    "label": "Piece",
+    "short": "piece",
+    "unit_qty": 1,
+    "price_kes": null
+   },
+   {
+    "tier": "half_dozen",
+    "label": "Half-dozen (6)",
+    "short": "half-dozen",
+    "unit_qty": 6,
+    "price_kes": null
+   },
+   {
+    "tier": "dozen",
+    "label": "Dozen (12)",
+    "short": "dozen",
+    "unit_qty": 12,
+    "price_kes": null
+   },
+   {
+    "tier": "carton",
+    "label": "Carton",
+    "short": "carton",
+    "unit_qty": 12,
+    "price_kes": null
+   }
+  ]
+ },
+ {
+  "id": "flask-2l",
+  "name": "Thermos vacuum flask 2L",
+  "category": "tableware",
+  "size": "2 litres",
+  "description": "A family-size flask for tea at home, at church or at work.",
+  "in_stock": true,
+  "tiers": [
+   {
+    "tier": "piece",
+    "label": "Piece",
+    "short": "piece",
+    "unit_qty": 1,
+    "price_kes": null
+   },
+   {
+    "tier": "half_dozen",
+    "label": "Half-dozen (6)",
+    "short": "half-dozen",
+    "unit_qty": 6,
+    "price_kes": null
+   },
+   {
+    "tier": "dozen",
+    "label": "Dozen (12)",
+    "short": "dozen",
+    "unit_qty": 12,
+    "price_kes": null
+   },
+   {
+    "tier": "carton",
+    "label": "Carton",
+    "short": "carton",
+    "unit_qty": 12,
+    "price_kes": null
+   }
+  ]
+ },
+ {
+  "id": "flask-32l",
+  "name": "Thermos vacuum flask 3.2L",
+  "category": "tableware",
+  "size": "3.2 litres",
+  "description": "Large flask for events and institutions.",
+  "in_stock": true,
+  "tiers": [
+   {
+    "tier": "piece",
+    "label": "Piece",
+    "short": "piece",
+    "unit_qty": 1,
+    "price_kes": null
+   },
+   {
+    "tier": "half_dozen",
+    "label": "Half-dozen (6)",
+    "short": "half-dozen",
+    "unit_qty": 6,
+    "price_kes": null
+   },
+   {
+    "tier": "dozen",
+    "label": "Dozen (12)",
+    "short": "dozen",
+    "unit_qty": 12,
+    "price_kes": null
+   },
+   {
+    "tier": "carton",
+    "label": "Carton",
+    "short": "carton",
+    "unit_qty": 6,
+    "price_kes": null
+   }
+  ]
+ },
+ {
+  "id": "cutlery-spoons",
+  "name": "Stainless steel spoons",
+  "category": "tableware",
+  "size": "Table or tea spoons",
+  "description": "Rust-resistant stainless steel spoons, sold by the dozen or carton for homes and caterers.",
+  "in_stock": true,
+  "tiers": [
+   {
+    "tier": "piece",
+    "label": "Piece",
+    "short": "piece",
+    "unit_qty": 1,
+    "price_kes": null
+   },
+   {
+    "tier": "half_dozen",
+    "label": "Half-dozen (6)",
+    "short": "half-dozen",
+    "unit_qty": 6,
+    "price_kes": null
+   },
+   {
+    "tier": "dozen",
+    "label": "Dozen (12)",
+    "short": "dozen",
+    "unit_qty": 12,
+    "price_kes": null
+   },
+   {
+    "tier": "carton",
+    "label": "Carton",
+    "short": "carton",
+    "unit_qty": 12,
+    "price_kes": null
+   }
+  ]
+ },
+ {
+  "id": "kitchen-knife",
+  "name": "Kitchen knife and chopping board",
+  "category": "tableware",
+  "size": "Set",
+  "description": "Everyday kitchen knife with a chopping board.",
+  "in_stock": true,
+  "tiers": [
+   {
+    "tier": "piece",
+    "label": "Piece",
+    "short": "piece",
+    "unit_qty": 1,
+    "price_kes": null
+   },
+   {
+    "tier": "half_dozen",
+    "label": "Half-dozen (6)",
+    "short": "half-dozen",
+    "unit_qty": 6,
+    "price_kes": null
+   },
+   {
+    "tier": "dozen",
+    "label": "Dozen (12)",
+    "short": "dozen",
+    "unit_qty": 12,
+    "price_kes": null
+   },
+   {
+    "tier": "carton",
+    "label": "Carton",
+    "short": "carton",
+    "unit_qty": 12,
+    "price_kes": null
+   }
+  ]
+ },
+ {
+  "id": "serving-tray",
+  "name": "Serving tray and water jug",
+  "category": "tableware",
+  "size": "Assorted",
+  "description": "Plastic serving trays and water jugs for the table.",
+  "in_stock": true,
+  "tiers": [
+   {
+    "tier": "piece",
+    "label": "Piece",
+    "short": "piece",
+    "unit_qty": 1,
+    "price_kes": null
+   },
+   {
+    "tier": "half_dozen",
+    "label": "Half-dozen (6)",
+    "short": "half-dozen",
+    "unit_qty": 6,
+    "price_kes": null
+   },
+   {
+    "tier": "dozen",
+    "label": "Dozen (12)",
+    "short": "dozen",
+    "unit_qty": 12,
+    "price_kes": null
+   },
+   {
+    "tier": "carton",
+    "label": "Carton",
+    "short": "carton",
+    "unit_qty": 12,
+    "price_kes": null
+   }
+  ]
+ },
+ {
+  "id": "basin",
+  "name": "Plastic basin",
+  "category": "plastics",
+  "size": "Small, medium, large",
+  "description": "Heavy-duty basin for washing and laundry. Nests by size to save space.",
+  "in_stock": true,
+  "tiers": [
+   {
+    "tier": "piece",
+    "label": "Piece",
+    "short": "piece",
+    "unit_qty": 1,
+    "price_kes": null
+   },
+   {
+    "tier": "half_dozen",
+    "label": "Half-dozen (6)",
+    "short": "half-dozen",
+    "unit_qty": 6,
+    "price_kes": null
+   },
+   {
+    "tier": "dozen",
+    "label": "Dozen (12)",
+    "short": "dozen",
+    "unit_qty": 12,
+    "price_kes": null
+   },
+   {
+    "tier": "carton",
+    "label": "Carton",
+    "short": "carton",
+    "unit_qty": 12,
+    "price_kes": null
+   }
+  ]
+ },
+ {
+  "id": "bucket",
+  "name": "Plastic bucket with handle",
+  "category": "plastics",
+  "size": "10L and 20L",
+  "description": "Strong bucket for water and the compound.",
+  "in_stock": true,
+  "tiers": [
+   {
+    "tier": "piece",
+    "label": "Piece",
+    "short": "piece",
+    "unit_qty": 1,
+    "price_kes": null
+   },
+   {
+    "tier": "half_dozen",
+    "label": "Half-dozen (6)",
+    "short": "half-dozen",
+    "unit_qty": 6,
+    "price_kes": null
+   },
+   {
+    "tier": "dozen",
+    "label": "Dozen (12)",
+    "short": "dozen",
+    "unit_qty": 12,
+    "price_kes": null
+   },
+   {
+    "tier": "carton",
+    "label": "Carton",
+    "short": "carton",
+    "unit_qty": 12,
+    "price_kes": null
+   }
+  ]
+ },
+ {
+  "id": "crate",
+  "name": "Storage crate",
+  "category": "plastics",
+  "size": "18L to 60L",
+  "description": "Stackable plastic crate for storage and transport.",
+  "in_stock": true,
+  "tiers": [
+   {
+    "tier": "piece",
+    "label": "Piece",
+    "short": "piece",
+    "unit_qty": 1,
+    "price_kes": null
+   },
+   {
+    "tier": "half_dozen",
+    "label": "Half-dozen (6)",
+    "short": "half-dozen",
+    "unit_qty": 6,
+    "price_kes": null
+   },
+   {
+    "tier": "dozen",
+    "label": "Dozen (12)",
+    "short": "dozen",
+    "unit_qty": 12,
+    "price_kes": null
+   },
+   {
+    "tier": "carton",
+    "label": "Carton",
+    "short": "carton",
+    "unit_qty": 6,
+    "price_kes": null
+   }
+  ]
+ },
+ {
+  "id": "chair",
+  "name": "Plastic chair",
+  "category": "plastics",
+  "size": "Stackable",
+  "description": "Outdoor plastic chair, popular for events and compounds.",
+  "in_stock": true,
+  "tiers": [
+   {
+    "tier": "piece",
+    "label": "Piece",
+    "short": "piece",
+    "unit_qty": 1,
+    "price_kes": null
+   },
+   {
+    "tier": "half_dozen",
+    "label": "Half-dozen (6)",
+    "short": "half-dozen",
+    "unit_qty": 6,
+    "price_kes": null
+   },
+   {
+    "tier": "dozen",
+    "label": "Dozen (12)",
+    "short": "dozen",
+    "unit_qty": 12,
+    "price_kes": null
+   },
+   {
+    "tier": "carton",
+    "label": "Carton",
+    "short": "carton",
+    "unit_qty": 8,
+    "price_kes": null
+   }
+  ]
+ },
+ {
+  "id": "dish-rack",
+  "name": "Dish rack and drainer",
+  "category": "plastics",
+  "size": "Standard",
+  "description": "Keeps washed plates and cups tidy and dry.",
+  "in_stock": true,
+  "tiers": [
+   {
+    "tier": "piece",
+    "label": "Piece",
+    "short": "piece",
+    "unit_qty": 1,
+    "price_kes": null
+   },
+   {
+    "tier": "half_dozen",
+    "label": "Half-dozen (6)",
+    "short": "half-dozen",
+    "unit_qty": 6,
+    "price_kes": null
+   },
+   {
+    "tier": "dozen",
+    "label": "Dozen (12)",
+    "short": "dozen",
+    "unit_qty": 12,
+    "price_kes": null
+   },
+   {
+    "tier": "carton",
+    "label": "Carton",
+    "short": "carton",
+    "unit_qty": 6,
+    "price_kes": null
+   }
+  ]
+ },
+ {
+  "id": "dustbin",
+  "name": "Dustbin",
+  "category": "plastics",
+  "size": "With lid",
+  "description": "Refuse container with a lid.",
+  "in_stock": true,
+  "tiers": [
+   {
+    "tier": "piece",
+    "label": "Piece",
+    "short": "piece",
+    "unit_qty": 1,
+    "price_kes": null
+   },
+   {
+    "tier": "half_dozen",
+    "label": "Half-dozen (6)",
+    "short": "half-dozen",
+    "unit_qty": 6,
+    "price_kes": null
+   },
+   {
+    "tier": "dozen",
+    "label": "Dozen (12)",
+    "short": "dozen",
+    "unit_qty": 12,
+    "price_kes": null
+   },
+   {
+    "tier": "carton",
+    "label": "Carton",
+    "short": "carton",
+    "unit_qty": 6,
+    "price_kes": null
+   }
+  ]
+ },
+ {
+  "id": "mop-broom",
+  "name": "Mop, broom and dustpan",
+  "category": "plastics",
+  "size": "Cleaning",
+  "description": "Floor mops, brooms and dustpans.",
+  "in_stock": true,
+  "tiers": [
+   {
+    "tier": "piece",
+    "label": "Piece",
+    "short": "piece",
+    "unit_qty": 1,
+    "price_kes": null
+   },
+   {
+    "tier": "half_dozen",
+    "label": "Half-dozen (6)",
+    "short": "half-dozen",
+    "unit_qty": 6,
+    "price_kes": null
+   },
+   {
+    "tier": "dozen",
+    "label": "Dozen (12)",
+    "short": "dozen",
+    "unit_qty": 12,
+    "price_kes": null
+   },
+   {
+    "tier": "carton",
+    "label": "Carton",
+    "short": "carton",
+    "unit_qty": 12,
+    "price_kes": null
+   }
+  ]
+ },
+ {
+  "id": "padlock",
+  "name": "Padlock",
+  "category": "plastics",
+  "size": "Basic hardware",
+  "description": "Basic padlocks for doors, gates and stores.",
+  "in_stock": true,
+  "tiers": [
+   {
+    "tier": "piece",
+    "label": "Piece",
+    "short": "piece",
+    "unit_qty": 1,
+    "price_kes": null
+   },
+   {
+    "tier": "half_dozen",
+    "label": "Half-dozen (6)",
+    "short": "half-dozen",
+    "unit_qty": 6,
+    "price_kes": null
+   },
+   {
+    "tier": "dozen",
+    "label": "Dozen (12)",
+    "short": "dozen",
+    "unit_qty": 12,
+    "price_kes": null
+   },
+   {
+    "tier": "carton",
+    "label": "Carton",
+    "short": "carton",
+    "unit_qty": 12,
+    "price_kes": null
+   }
+  ]
+ },
+ {
+  "id": "paper-bags",
+  "name": "Paper carrier bags",
+  "category": "packaging",
+  "size": "Kraft, assorted sizes",
+  "description": "Kraft paper bags for shops, boutiques and takeaway.",
+  "in_stock": true,
+  "tiers": [
+   {
+    "tier": "piece",
+    "label": "Piece",
+    "short": "piece",
+    "unit_qty": 1,
+    "price_kes": null
+   },
+   {
+    "tier": "dozen",
+    "label": "Dozen (12)",
+    "short": "dozen",
+    "unit_qty": 12,
+    "price_kes": null
+   },
+   {
+    "tier": "carton",
+    "label": "Carton",
+    "short": "carton",
+    "unit_qty": 24,
+    "price_kes": null
+   }
+  ]
+ },
+ {
+  "id": "polythene-bags",
+  "name": "Polythene carrier bags",
+  "category": "packaging",
+  "size": "Assorted",
+  "description": "Carrier bags and reusable bags, sold by the pack, bundle or carton.",
+  "in_stock": true,
+  "tiers": [
+   {
+    "tier": "piece",
+    "label": "Piece",
+    "short": "piece",
+    "unit_qty": 1,
+    "price_kes": null
+   },
+   {
+    "tier": "dozen",
+    "label": "Dozen (12)",
+    "short": "dozen",
+    "unit_qty": 12,
+    "price_kes": null
+   },
+   {
+    "tier": "carton",
+    "label": "Carton",
+    "short": "carton",
+    "unit_qty": 24,
+    "price_kes": null
+   }
+  ]
+ },
+ {
+  "id": "storage-bags",
+  "name": "Food storage bags and wraps",
+  "category": "packaging",
+  "size": "Assorted",
+  "description": "Food storage bags and packaging wraps.",
+  "in_stock": true,
+  "tiers": [
+   {
+    "tier": "piece",
+    "label": "Piece",
+    "short": "piece",
+    "unit_qty": 1,
+    "price_kes": null
+   },
+   {
+    "tier": "dozen",
+    "label": "Dozen (12)",
+    "short": "dozen",
+    "unit_qty": 12,
+    "price_kes": null
+   },
+   {
+    "tier": "carton",
+    "label": "Carton",
+    "short": "carton",
+    "unit_qty": 24,
+    "price_kes": null
+   }
+  ]
+ },
+ {
+  "id": "takeaway-boxes",
+  "name": "Takeaway containers",
+  "category": "packaging",
+  "size": "Assorted",
+  "description": "Takeaway food containers for restaurants and caterers.",
+  "in_stock": true,
+  "tiers": [
+   {
+    "tier": "piece",
+    "label": "Piece",
+    "short": "piece",
+    "unit_qty": 1,
+    "price_kes": null
+   },
+   {
+    "tier": "dozen",
+    "label": "Dozen (12)",
+    "short": "dozen",
+    "unit_qty": 12,
+    "price_kes": null
+   },
+   {
+    "tier": "carton",
+    "label": "Carton",
+    "short": "carton",
+    "unit_qty": 24,
+    "price_kes": null
+   }
+  ]
+ },
+ {
+  "id": "kit-50",
+  "name": "Catering kit for 50 guests",
+  "category": "kits",
+  "size": "50 guests",
+  "description": "Bundle of sufurias, serving trays, cutlery and flasks sized for about 50 guests. Contents confirmed on WhatsApp.",
+  "in_stock": true,
+  "tiers": [
+   {
+    "tier": "piece",
+    "label": "Kit",
+    "short": "kit",
+    "unit_qty": 1,
+    "price_kes": null
+   }
+  ]
+ },
+ {
+  "id": "kit-100",
+  "name": "Catering kit for 100 guests",
+  "category": "kits",
+  "size": "100 guests",
+  "description": "Bundle of sufurias, serving trays, cutlery and flasks sized for about 100 guests. Contents confirmed on WhatsApp.",
+  "in_stock": true,
+  "tiers": [
+   {
+    "tier": "piece",
+    "label": "Kit",
+    "short": "kit",
+    "unit_qty": 1,
+    "price_kes": null
+   }
+  ]
+ },
+ {
+  "id": "kit-200",
+  "name": "Catering kit for 200 guests",
+  "category": "kits",
+  "size": "200 guests",
+  "description": "Bundle of sufurias, serving trays, cutlery and flasks sized for about 200 guests. Contents confirmed on WhatsApp.",
+  "in_stock": true,
+  "tiers": [
+   {
+    "tier": "piece",
+    "label": "Kit",
+    "short": "kit",
+    "unit_qty": 1,
+    "price_kes": null
+   }
+  ]
+ }
+]

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your Cart | Mali Mali Kimana</title>
+<meta name="description" content="Review your cart and send your order to Mali Mali Kimana on WhatsApp.">
+<link rel="canonical" href="https://YOUR-USERNAME.github.io/mali-mali-kimana/cart.html">
+<meta property="og:title" content="Your Cart | Mali Mali Kimana">
+<meta property="og:description" content="Review your cart and send your order to Mali Mali Kimana on WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://YOUR-USERNAME.github.io/mali-mali-kimana/cart.html">
+<meta name="theme-color" content="#C9AD82">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<meta name="robots" content="noindex">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="index.html"><span class="mark" aria-hidden="true">MM</span>Mali Mali Kimana</a>
+<button class="menubtn" aria-expanded="false" aria-controls="mainnav">Menu</button>
+<nav class="main" id="mainnav" aria-label="Main"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="gallery.html">Gallery</a><a href="about.html">About</a><a href="contact.html">Contact</a><a class="cartlink" href="cart.html" aria-current="page">Cart (<span data-cart-count>0</span>)</a></nav>
+</div></header>
+<main id="main">
+<section class="pagehead"><div class="wrap"><h1>Your cart</h1><p>Review your items, then send the order to us on WhatsApp. We confirm today's price, stock and delivery before you pay.</p></div></section>
+<section class="sec"><div class="wrap narrow"><div id="cart-items" aria-live="polite"></div>
+<div id="order-panel" hidden><p style="font-size:1.15rem;margin-top:14px"><strong>Total:</strong> <span id="cart-total" class="price"></span></p>
+<form class="form card" id="order-form"><h2>Your details</h2>
+<label for="on">Your name</label><input id="on" name="name" required autocomplete="name">
+<label for="ot">Town or area</label><input id="ot" name="town" required>
+<label for="od">Delivery</label><select id="od" name="delivery"><option>Collect in Kimana</option><option>Delivery within Kimana</option><option>Send upcountry by SACCO or courier</option></select>
+<label for="op">Payment</label><select id="op" name="payment"><option>M-Pesa Till or Paybill</option><option>Cash on delivery (within town)</option></select>
+<label for="oo">Notes (optional)</label><textarea id="oo" name="notes" rows="3"></textarea>
+<p style="margin:14px 0 0"><button class="btn" type="submit">Send order on WhatsApp</button></p></form></div></div></section></main>
+<footer class="site"><div class="wrap"><div class="grid">
+<div><h3>Mali Mali Kimana</h3><p>Household goods, cookware, plastics, packaging and catering equipment in Kimana, Kajiado County. Retail by the piece, wholesale by the dozen and carton.</p></div>
+<div><h3>Pages</h3><p><a href="index.html">Home</a><br><a href="shop.html">Shop</a><br><a href="gallery.html">Gallery</a><br><a href="about.html">About us</a><br><a href="contact.html">Contact</a></p></div>
+<div><h3>Visit or message us</h3><p>Kimana town, Kajiado County, Kenya<br>WhatsApp: [PHONE NUMBER]<br>Open: [OPENING HOURS]<br><a href="#" data-wa="Hello, I would like to ask about your products.">Chat on WhatsApp</a></p></div>
+</div><small>© 2026 Mali Mali Kimana. All rights reserved.</small></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body></html>
